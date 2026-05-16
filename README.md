@@ -22,7 +22,7 @@ So we built **DSA Arena**: a shared progress hub where we log solves by topic an
 
 ## Built with
 
-This project was built together by **[Satyam](https://github.com/cavemansatyn-design)** and **[Mohd. Taiyab Jazim](https://github.com/NoOneOwO)**.
+This project was built together by **[Satyam Singh](https://github.com/cavemansatyn-design)** and **[Mohd. Taiyab Jazim](https://github.com/NoOneOwO)**.
 
 ## Screenshots
 
